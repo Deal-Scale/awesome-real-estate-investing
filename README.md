@@ -71,6 +71,7 @@
 * [The Close](https://theclose.com/)
 * [HousingWire](https://www.housingwire.com/)
 * [Inman](https://www.inman.com/)
+* * [Landlord Software Hub](https://landlordsoftwarehub.com/best-property-management-software/) – Independent reviews of property management software for small landlords, with real fees, real cons and an original study of tenant ACH fees on "free" landlord apps.
 
 ### Events & Conferences
 
