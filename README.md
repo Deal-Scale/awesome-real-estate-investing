@@ -98,6 +98,7 @@
 * [Trulia](https://www.trulia.com/)
 * [Homes.com](https://www.homes.com/)
 * [Roofstock](https://www.roofstock.com/)
+* [Engawa](https://engawahomes.com/) - English-language map of Japanese akiya, kominka and land listings from municipal akiya banks across all 47 prefectures, with earthquake, flood and landslide hazard data on every home.
 
 ### Analytics & Data Platforms
 
