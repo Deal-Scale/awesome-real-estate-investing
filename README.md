@@ -105,6 +105,7 @@
 * [CompStak](https://www.compstak.com/)
 * [Reonomy](https://www.reonomy.com/)
 * [HomesToCompare](https://www.homestocompare.com/)
+* [CourtEquity](https://courtequity.com/) - Daily US sheriff sale lists with amounts due, postponement history and equity estimates.
 
 ### CRMs & Automation Tools
 
