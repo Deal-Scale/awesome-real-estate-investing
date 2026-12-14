@@ -71,6 +71,7 @@
 * [The Close](https://theclose.com/)
 * [HousingWire](https://www.housingwire.com/)
 * [Inman](https://www.inman.com/)
+* [Private Mortgage Investing: How It Works, Risks and Due Diligence](https://passivereturn.com/ultimate-guide-to-private-mortgage-investing-what-you-need-to-know/) — A Myers Investment Group guide comparing individual mortgage notes and funds, with due-diligence questions on lien priority, collateral valuation, liquidity, and loss of principal.
 
 ### Events & Conferences
 
