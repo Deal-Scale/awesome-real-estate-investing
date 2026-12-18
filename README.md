@@ -105,6 +105,7 @@
 * [CompStak](https://www.compstak.com/)
 * [Reonomy](https://www.reonomy.com/)
 * [HomesToCompare](https://www.homestocompare.com/)
+* [Tokyo Condo Explorer](https://tokyo-condo-explorer.japandigitalworks.workers.dev/) – Free explorer for official Tokyo condominium transaction prices by ward, based on MLIT open data (past transactions, not asking prices).
 
 ### CRMs & Automation Tools
 
