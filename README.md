@@ -105,6 +105,7 @@
 * [CompStak](https://www.compstak.com/)
 * [Reonomy](https://www.reonomy.com/)
 * [HomesToCompare](https://www.homestocompare.com/)
+* [PropBrief](https://propbrief.nz/) - Free New Zealand address check: official LINZ parcel, council zoning and hazard overlays for Christchurch, Wellington and Auckland, with the source of each layer.
 
 ### CRMs & Automation Tools
 
