@@ -105,6 +105,7 @@
 * [CompStak](https://www.compstak.com/)
 * [Reonomy](https://www.reonomy.com/)
 * [HomesToCompare](https://www.homestocompare.com/)
+* [Rentyield](https://rentyield.acebiomedlabs.com/) - Rental property deal calculator: cash flow, cap rate, cash-on-cash return, DSCR and the 1% rule in the browser.
 
 ### CRMs & Automation Tools
 
