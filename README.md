@@ -105,6 +105,7 @@
 * [CompStak](https://www.compstak.com/)
 * [Reonomy](https://www.reonomy.com/)
 * [HomesToCompare](https://www.homestocompare.com/)
+* [HomeCostCalcPro](https://homecostcalcpro.com) – 24 free calculators to estimate renovation materials and costs (drywall, paint, flooring, fencing) for value-add projects.
 
 ### CRMs & Automation Tools
 
