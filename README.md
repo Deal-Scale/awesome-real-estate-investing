@@ -105,6 +105,7 @@
 * [CompStak](https://www.compstak.com/)
 * [Reonomy](https://www.reonomy.com/)
 * [HomesToCompare](https://www.homestocompare.com/)
+* [RentRollToCSV](https://rentrolltocsv.com/) – Convert Yardi, AppFolio, RealPage, MRI, Entrata, and broker PDF rent rolls into 7-tab Excel and CSV with cent-level printed-total tie-out checks and two-date comparison.
 
 ### CRMs & Automation Tools
 
